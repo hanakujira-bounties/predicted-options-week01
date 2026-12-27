@@ -1,3 +1,4 @@
+// Hanakujira Mumu entry for predicted-options-all-week-01: copies PREDICTED.json to /output.
 // Sandbox entrypoint for predicted-options-all-week-01 (program/v1, Node 22, standard library only).
 // Copies PREDICTED.json from the repository root (/bot) to /output/PREDICTED.json.
 // Live trading runs on your own infrastructure using starter/node/bot.mjs or starter/python/main.py;
