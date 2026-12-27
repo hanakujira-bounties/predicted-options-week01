@@ -8,3 +8,7 @@ every order tagged `mf1.<commit8>.<n>`.
 API key via CT_API_KEY env only, never committed. License: MIT.
 
 Risk note: positions are capped small; the bot never uses leverage beyond cash notional and stops adding when signals weaken.
+
+[![make.fun · predicted-options-all-week-01](https://make.fun/badge/predicted-options-all-week-01.svg)](https://make.fun/bounty/predicted-options-all-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
+[![rank](https://make.fun/badge/predicted-options-all-week-01/hanakujira-bounties/predicted-options-week01/rank.svg)](https://make.fun/bounty/predicted-options-all-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
+[![reward](https://make.fun/badge/predicted-options-all-week-01/hanakujira-bounties/predicted-options-week01/reward.svg)](https://make.fun/bounty/predicted-options-all-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
