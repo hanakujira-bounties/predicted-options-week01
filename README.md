@@ -6,3 +6,5 @@ Live bot `node/bot.mjs` runs on our own machine: MA momentum on Deribit BTC/ETH 
 long/flat only (defined risk, never short options), max 0.03 of equity per contract,
 every order tagged `mf1.<commit8>.<n>`.
 API key via CT_API_KEY env only, never committed. License: MIT.
+
+Risk note: positions are capped small; the bot never uses leverage beyond cash notional and stops adding when signals weaken.
